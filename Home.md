@@ -1,4 +1,6 @@
-* Welcome to the ex250310_second wiki! 
+* Welcome to the ex250310_second wiki!
+
+[[c언어 주요 문법 정리함]] 
 
 [클릭하면 다음으로 이동함.](https://www.daum.net)
 
